@@ -51,6 +51,7 @@ HRW.Bounded.assignments(["a", "b", "c", "d"], ["x", "y"], epsilon: 0.0)
 
 ## Benchmarks
 
+```
 Operating System: macOS
 CPU Information: Apple M4 Pro
 Number of Available Cores: 14
@@ -130,3 +131,4 @@ HRW.owner                            1.40 K - 1475.73x slower +714.08 μs
 HRW.owner (weighted)                 0.80 K - 2596.68x slower +1256.86 μs
 
 Reproduce with `elixir benches/bench.exs`.
+```
