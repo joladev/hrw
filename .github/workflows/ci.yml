@@ -9,7 +9,7 @@ on:
 jobs:
   test:
     name: Test (Elixir ${{ matrix.elixir }} / OTP ${{ matrix.otp }}${{ matrix.unlock && ' / unlock' || '' }})
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.runs-on || 'ubuntu-latest' }}
 
     strategy:
       fail-fast: false
@@ -18,6 +18,7 @@ jobs:
           - elixir: "1.15.0"
             otp: "24.3"
             unlock: false
+            runs-on: ubuntu-24.04
           - elixir: "1.20.0"
             otp: "29.0.1"
             unlock: false
